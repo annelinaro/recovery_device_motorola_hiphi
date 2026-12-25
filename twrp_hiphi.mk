@@ -28,6 +28,6 @@ PRODUCT_MANUFACTURER := motorola
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="hiphi-user 12 T1SH33.35-23-20 00de5 release-keys"
+    PRIVATE_BUILD_DESC="hiphi_g-user 14 U1SHS34.1-177-6-4 a6297-fe691 release-keys"
 
-BUILD_FINGERPRINT := motorola/hiphi/hiphi:12/T1SH33.35-23-20/00de5:user/release-keys
+BUILD_FINGERPRINT := motorola/hiphi_g/hiphi:14/U1SHS34.1-177-6-4/a6297-fe691:user/release-keys

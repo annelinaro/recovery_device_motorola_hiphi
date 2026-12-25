@@ -28,7 +28,7 @@ AB_OTA_POSTINSTALL_CONFIG += \
     FILESYSTEM_TYPE_vendor=ext4 \
     POSTINSTALL_OPTIONAL_vendor=true
 
-# Boot control HAL
+# Boot control HAL, must match AOSPA qcom-bootctrl split-LUN slots
 PRODUCT_PACKAGES += \
     android.hardware.boot@1.2-impl-qti \
     android.hardware.boot@1.2-impl-qti.recovery \
@@ -52,6 +52,11 @@ PRODUCT_PACKAGES += \
 
 # Dynamic partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
+
+# EROFS utilities
+PRODUCT_PACKAGES += \
+    mkfs.erofs \
+    fsck.erofs
 
 # F2FS utilities
 PRODUCT_PACKAGES += \

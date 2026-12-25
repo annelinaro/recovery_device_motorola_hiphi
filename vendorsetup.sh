@@ -43,7 +43,7 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 
 	# General settings
 	export FOX_VERSION=1-13
-	export OF_MAINTAINER="7Soldier"
+	export OF_MAINTAINER="annelinaro"
 	export TARGET_DEVICE_ALT="hiphi,hiphic,hiphid,XT2201-1,XT2201-2,XT2201-3,XT2201-4,XT2201-6"
 	export FOX_TARGET_DEVICES="hiphi,hiphic,hiphid,XT2201-1,XT2201-2,XT2201-3,XT2201-4,XT2201-6"
 	export OF_AB_DEVICE_WITH_RECOVERY_PARTITION=1
@@ -51,7 +51,7 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	export OF_DISABLE_OTA_MENU=1
 	export OF_USE_LZ4_COMPRESSION=1
 	export OF_USE_GREEN_LED=0
-        export OF_QUICK_BACKUP_LIST="/boot;/data;"
+        export OF_QUICK_BACKUP_LIST="/boot;/vendor_boot;/dtbo;/recovery;/data;"
 	export OF_NO_TREBLE_COMPATIBILITY_CHECK=1
 	export FOX_ENABLE_APP_MANAGER=1
 
